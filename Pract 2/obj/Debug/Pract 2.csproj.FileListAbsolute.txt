@@ -1,0 +1,6 @@
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\obj\Debug\Pract 2.csproj.AssemblyReference.cache
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\obj\Debug\Pract 2.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\bin\Debug\Pract_2.exe
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\bin\Debug\Pract_2.pdb
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\obj\Debug\Pract_2.exe
+C:\Users\Пользователь\RiderProjects\Pract 2\Pract 2\obj\Debug\Pract_2.pdb
